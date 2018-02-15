@@ -1,0 +1,2 @@
+<img src="https://image.ibb.co/i0cuvn/Zrzut_ekranu_z_2018_02_16_00_47_48.png" alt="Zrzut_ekranu_z_2018_02_16_00_47_48" border="0">
+<img src="https://image.ibb.co/nF1yMS/Zrzut_ekranu_z_2018_02_16_00_48_10.png" alt="Zrzut_ekranu_z_2018_02_16_00_48_10" border="0">
