@@ -1,0 +1,1 @@
+<img src="https://image.ibb.co/dNU7Fn/Zrzut_ekranu_z_2018_02_16_00_57_48.png" alt="Zrzut_ekranu_z_2018_02_16_00_57_48" border="0">
